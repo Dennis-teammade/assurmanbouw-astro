@@ -14,7 +14,7 @@ const partners: Partner[] = [
   { name: 'DKV', logo: '/dkv.webp' },
   { name: 'Dela', logo: '/dela.webp' },
   { name: 'Euromex', logo: '/Euromex.webp' },
-  { name: 'Europ Assistance', logo: '/europ-assistance.webp' },
+  { name: 'Redion', logo: '/redion.webp' },
   { name: 'Optimco', logo: '/optimco.webp' },
   { name: 'VAB', logo: '/vab.webp' },
 ];
